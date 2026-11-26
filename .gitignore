@@ -1,0 +1,4 @@
+# local run outputs, never committed
+/output/
+out/
+node_modules/
